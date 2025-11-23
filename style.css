@@ -8,7 +8,7 @@
     outline: 1px solid red; /* чтобы контейнер был виден, в конце можно будет удалить это св-во */
     margin: 0 auto;
     width: 100%;
-    /* 📍 Максимальная ширина для контейнера */
+    max-width: 1140px;/* 📍 Максимальная ширина для контейнера */
 }
 
 body {
@@ -31,15 +31,17 @@ header span {
     background-color: #fafaff;
     padding: 60px 0;
     min-height: 100vh;
-    /* 📍 Свойства flexbox для размещения container-a вертикально по центру */
+    display: flex;
+    align-items: center;/* 📍 Свойства flexbox для размещения container-a вертикально по центру */
 }
 
 .main-section .wrapper {
-    /* 📍 Свойствa flexbox для размещения блока с текстом и изображения в ряд, и центрирования их по вертикали */
+    display: flex;/* 📍 Свойствa flexbox для размещения блока с текстом и изображения в ряд, и центрирования их по вертикали */
+    align-items: center;
 }
 
 .text-wrapper {
-    /* 📍 Cвойство для ограничения ширины блока с текстом в первой секции */
+    max-width: 425px; /* 📍 Cвойство для ограничения ширины блока с текстом в первой секции */
 }
 
 .main-title {
@@ -63,7 +65,9 @@ header span {
 }
 
 .about-section .wrapper {
-    /* 📍 Свойствa flexbox для отступов между элементами select, .info-wrapper и .skills-wrapper  */
+    display: flex;
+    flex-direction: column;
+    gap: 60px;/* 📍 Свойствa flexbox для отступов между элементами select, .info-wrapper и .skills-wrapper  */
 }
 
 select {
@@ -81,12 +85,12 @@ select {
 
 select:hover,
 .text-field:hover {
-    /* 📍 Стили для выпадающего списка и текстового поля при наведении курсора */
+   border-color: #2965F1; /* 📍 Стили для выпадающего списка и текстового поля при наведении курсора */
 }
 
 
 .info-wrapper {
-    /* 📍 Свойство flexbox для расположения 2-х списков в ряд */
+    display: flex ;/* 📍 Свойство flexbox для расположения 2-х списков в ряд */
 }
 
 .section-title {
@@ -102,7 +106,9 @@ select:hover,
 
 .frameworks-list,
 .books-list {
-    /* 📍 Свойства flexbox для отступов между элементами в списках */
+    display: flex;
+    flex-direction: column;
+    gap: 16px;/* 📍 Свойства flexbox для отступов между элементами в списках */
 }
 
 .frameworks-list {
@@ -113,17 +119,22 @@ select:hover,
 }
 
 .skills-block {
-    /* 📍 Свойства flexbox для расположения формы над элементами с классом .label */
+    display: flex;
+    flex-direction: column-reverse; /* 📍 Свойства flexbox для расположения формы над элементами с классом .label */
 }
 
 .skills {
-    /* 📍 Свойства flexbox для расположения элементов с классом .label */
+    min-width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;/* 📍 Свойства flexbox для расположения элементов с классом .label */
 }
 
 .books-list {
     font-weight: 400;
     font-size: 16px;
     padding-left: 20px;
+    min-width: 50%;
 }
 
 .label {
@@ -159,7 +170,8 @@ form {
 }
 
 .btn:hover {
-    /* 📍 Стили для кнопки при наведении курсора */
+    background-color: #2965F1;
+    cursor: pointer;/* 📍 Стили для кнопки при наведении курсора */
 }
 
 .line {
@@ -181,7 +193,7 @@ th, td {
 footer {
     background-color: rgba(163, 167, 255, 0.3);
     padding: 26px 0;
-    /* 📍 Свойство для расположения ссылки горизонтально по центру */
+    text-align: center;/* 📍 Свойство для расположения ссылки горизонтально по центру */
 }
 
 .footer-link {
@@ -192,5 +204,5 @@ footer {
 }
 
 .footer-link:hover {
-    /* 📍 Стили для ссылки при наведении курсора */
+    text-decoration: underline;/* 📍 Стили для ссылки при наведении курсора */
 }
